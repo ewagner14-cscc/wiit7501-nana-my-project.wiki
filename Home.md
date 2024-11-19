@@ -6,10 +6,10 @@ Put these values into the secrets and the variables within the GitHub settings m
 
 In variables add:
 
-CSCCUID: <your CSCC ID>
-ACR_HOST: week9wiit7501.azurecr.io
+- CSCCUID: <your CSCC ID>
+- ACR_HOST: week9wiit7501.azurecr.io
 
 In secrets add:
 
-DOCKER_PASSWORD: Email Eric and he will provide a password
-DOCKER_USER: week9wiit7501
+- DOCKER_PASSWORD: Email Eric and he will provide a password
+- DOCKER_USER: week9wiit7501
