@@ -6,7 +6,7 @@ Put these values into the secrets and the variables within the GitHub settings m
 
 In variables add:
 
-- CSCCUID: <your CSCC ID>
+- CSCCUID: your CSCC ID
 - ACR_HOST: week9wiit7501.azurecr.io
 
 In secrets add:
